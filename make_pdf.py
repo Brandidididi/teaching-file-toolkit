@@ -92,7 +92,7 @@ HEAD = [cell(f"<b>{h}</b>") for h in ("項目", "痛點", "套件", "一句話�
 
 def build():
     doc = SimpleDocTemplate(
-        "EP03_教學檔案處理_工具列表.pdf", pagesize=landscape(A4),
+        "教學檔案處理_工具列表.pdf", pagesize=landscape(A4),
         leftMargin=10 * mm, rightMargin=10 * mm,
         topMargin=9 * mm, bottomMargin=8 * mm)
     flow = []
@@ -131,7 +131,7 @@ def build():
     t.setStyle(TableStyle(style))
     flow.append(t)
     doc.build(flow)
-    print("PDF 產生完成：EP03_教學檔案處理_工具列表.pdf")
+    print("PDF 產生完成：教學檔案處理_工具列表.pdf")
 
 
 if __name__ == "__main__":

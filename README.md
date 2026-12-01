@@ -24,12 +24,15 @@
 
 | 檔案 | 說明 |
 |------|------|
-| [`slides.html`](slides.html) | EP03 完整簡報（可離線開啟，← → 切頁、F 全螢幕） |
-| [`EP03_大綱.md`](EP03_大綱.md) | 本集大綱與每段現場 demo 腳本 |
-| [`EP03_教學檔案處理_工具列表.md`](EP03_教學檔案處理_工具列表.md) | 老師的 Python 工具清單（痛點／套件／一句話） |
-| [`EP03_教學檔案處理_工具列表.pdf`](EP03_教學檔案處理_工具列表.pdf) | 上面清單的一頁式 PDF，方便列印／下載 |
+| [`slides.html`](slides.html) | 完整簡報（可離線開啟，← → 切頁、F 全螢幕） |
+| [`課程大綱與Demo腳本.md`](課程大綱與Demo腳本.md) | 課程流程大綱與現場 demo 腳本 |
+| [`教學檔案處理_工具列表.md`](教學檔案處理_工具列表.md) | 老師的 Python 工具清單（痛點／套件／一句話） |
+| [`教學檔案處理_工具列表.pdf`](教學檔案處理_工具列表.pdf) | 上面清單的一頁式 PDF，方便列印／下載 |
 | [`AGENT_SETUP_教學檔案處理工具包.md`](AGENT_SETUP_教學檔案處理工具包.md) | **給 AI Agent 讀的自動安裝檔** |
-| [`EP03_Python範例.md`](EP03_Python範例.md) | 完整工具地圖與選用說明 |
+| [`Python工具地圖與範例.md`](Python工具地圖與範例.md) | 完整工具地圖與選用說明 |
+| [`requirements.txt`](requirements.txt) | Windows／Mac 通用套件安裝清單 |
+| [`install_windows.bat`](install_windows.bat) | Windows 雙擊一鍵安裝檔 |
+| [`install_mac.command`](install_mac.command) | Mac 雙擊一鍵安裝檔 |
 | [`make_pdf.py`](make_pdf.py) | 重新產生 PDF 的腳本 |
 
 ## 🚀 一鍵安裝所有工具（重點！）
