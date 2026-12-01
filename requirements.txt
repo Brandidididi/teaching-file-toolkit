@@ -1,0 +1,32 @@
+# 教學檔案處理工具包（Windows / macOS 通用）
+# Word / Excel / PowerPoint 處理
+python-docx
+docxcompose
+openpyxl
+xlsxwriter
+pandas
+python-pptx
+
+# PDF 與圖像處理
+pypdf
+PyMuPDF
+pdfplumber
+pdf2image
+reportlab
+fpdf2
+pillow
+matplotlib
+
+# 二維碼 / AI 格式轉換 / OCR / Office 轉 PDF
+qrcode
+markitdown
+ocrmypdf
+docx2pdf
+
+# 影音與語音工具
+edge-tts
+yt-dlp
+youtube-transcript-api
+
+# 僅 Windows 自動安裝（Office COM 自動化）
+pywin32; sys_platform == "win32"
